@@ -1,0 +1,12 @@
+name = "osama-store-files-api"
+main = "src/index.js"
+compatibility_date = "2026-11-26"
+
+[[r2_buckets]]
+binding = "FILES_BUCKET"
+bucket_name = "osama-store-files"
+
+[vars]
+# Replace with the exact deployed Pages origin, for example https://your-site.pages.dev
+ALLOWED_ORIGIN = "https://YOUR-SITE.pages.dev"
+MAX_FILE_SIZE_MB = "100"

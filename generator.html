@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#090b16"><meta name="description" content="أداة توليد بيانات المحتوى بصيغة JSON لموقع OSAMA STORE."><title>مولّد المحتوى | OSAMA STORE</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/css/style.css"><script src="assets/js/common.js" defer></script><script src="assets/js/generator.js" defer></script></head>
+<body><a class="skip-link" href="#main">تجاوز إلى المحتوى</a><header class="site-header"><div class="container header-inner"><a class="brand" href="index.html"><span class="brand-mark">O</span><span>OSAMA <b>STORE</b></span></a><button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false">☰</button><nav class="main-nav" id="mainNav"><a href="index.html">الرئيسية</a><a href="index.html#games">الألعاب</a><a href="index.html#apps">التطبيقات</a><a href="index.html#browser">المتصفح</a><a href="index.html#websites">المواقع</a></nav><a class="header-action" href="generator.html">مولّد المحتوى</a></div></header>
+<main id="main" class="container page-main"><div class="breadcrumbs"><a href="index.html">الرئيسية</a><span> / </span><span>مولّد المحتوى</span></div><div class="page-intro"><span class="eyebrow">CONTENT TOOL</span><h1>أضف محتوى جديداً بسهولة</h1><p>املأ البيانات، أنشئ كائن JSON صحيحاً، ثم انسخه إلى ملف المحتوى.</p></div>
+<div class="generator-layout"><form class="form-card" id="contentForm" novalidate>
+<div class="form-grid">
+<label>المعرّف الفريد (بالإنجليزية)<input name="id" required pattern="[a-z0-9]+(?:-[a-z0-9]+)*" placeholder="مثال: my-new-game"><small>أحرف إنجليزية صغيرة وأرقام وشرطات فقط.</small></label>
+<label>اسم المحتوى<input name="title" required maxlength="90" placeholder="اسم اللعبة أو التطبيق أو الموقع"></label>
+<label>النوع<select name="type" required><option value="game">لعبة</option><option value="app">تطبيق</option><option value="browser">لعبة / أداة متصفح</option><option value="website">موقع إلكتروني</option></select></label>
+<label>القسم<input name="category" required maxlength="50" placeholder="مثال: football"></label>
+<label>اسم القسم بالعربية<input name="categoryLabel" required maxlength="60" placeholder="مثال: ألعاب كرة القدم"></label>
+<label>المنصة<input name="platform" required maxlength="60" placeholder="Android / Windows / Web"></label>
+<label>الحجم<input name="size" maxlength="40" placeholder="مثال: 250 MB أو يعمل عبر الويب"></label>
+<label>الإصدار<input name="version" maxlength="40" placeholder="مثال: 1.2.0"></label>
+<label class="full">رابط الصورة<input name="image" type="url" placeholder="https://..."><small>اتركه فارغاً لاستخدام الغلاف الافتراضي.</small></label>
+<label class="full">ملخص قصير<textarea name="summary" required maxlength="180" rows="2" placeholder="ملخص يظهر على بطاقة المحتوى"></textarea></label>
+<label class="full">الوصف الكامل<textarea name="description" required maxlength="3000" rows="5" placeholder="اكتب وصفاً واضحاً ومفيداً"></textarea></label>
+<label class="full">رابط التحميل أو التشغيل أو زيارة الموقع<input name="url" type="url" required placeholder="https://..."><small>استخدم رابطاً تملك حق نشره أو توجيه الزوار إليه.</small></label>
+<label class="full">كلمات مفتاحية<input name="tags" placeholder="كرة قدم, رياضة, محاكاة"><small>افصل الكلمات بفاصلة عربية أو إنجليزية.</small></label>
+<label class="check-label"><input name="featured" type="checkbox"> محتوى مميز</label>
+</div>
+<div class="form-actions"><button class="btn btn-primary" type="submit">توليد JSON</button><button class="btn btn-ghost" type="reset">مسح الحقول</button></div><p class="form-message" id="formMessage" role="status" aria-live="polite"></p>
+</form>
+<aside class="output-card"><div class="output-head"><div><span class="eyebrow">JSON OUTPUT</span><h2>الكود الناتج</h2></div><button class="btn btn-small btn-ghost" id="copyButton" type="button" disabled>نسخ الكود</button></div><pre class="code-output" id="jsonOutput" tabindex="0"><code>سيظهر كائن JSON هنا بعد إدخال البيانات والضغط على «توليد JSON».</code></pre><div class="instructions"><h3>أين أضع الكود؟</h3><ol><li>افتح <code>data/content.json</code> في GitHub.</li><li>أضف الكائن داخل المصفوفة <code>items</code>.</li><li>إذا كان هناك عنصر سابق، ضع فاصلة بين الكائنين.</li><li>احفظ التعديل وانتظر اكتمال نشر Cloudflare Pages.</li></ol><p>لا تضع فاصلة بعد آخر عنصر في المصفوفة. المولّد يتحقق من الحقول الأساسية، لكنه لا يستطيع التأكد من ملكية الرابط أو سلامة الملف.</p></div></aside></div>
+</main><footer class="site-footer"><div class="container footer-bottom"><span>© <span data-year></span> OSAMA STORE</span><a href="privacy.html">الخصوصية</a></div></footer></body></html>

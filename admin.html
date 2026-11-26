@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#090b16">
+  <title>لوحة المالك | OSAMA STORE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css"><link rel="stylesheet" href="assets/css/admin.css"><script src="assets/js/admin.js" defer></script>
+</head>
+<body class="admin-body">
+  <header class="site-header"><div class="container header-inner"><a class="brand" href="index.html"><span class="brand-mark">O</span><span>OSAMA <b>STORE</b></span></a><a class="header-action" href="index.html">العودة للمتجر ↗</a></div></header>
+  <main class="container admin-main">
+    <section class="admin-intro"><span class="eyebrow">OWNER CONTROL CENTER</span><h1>لوحة إدارة <span>الملفات</span></h1><p>مساحة خاصة بالمالك لرفع الملفات وإدارتها وإنشاء روابط تنزيل مباشرة.</p></section>
+    <section class="admin-card" id="setupNotice"><div class="admin-icon">⚙</div><div><h2>إعداد الاتصال مطلوب</h2><p>أدخل عنوان Cloudflare Worker ورمز المالك بعد إعدادهما. لا تضع الرمز في ملفات الموقع أو GitHub.</p></div></section>
+    <section class="admin-card login-card" id="loginPanel">
+      <div class="admin-card-head"><div><span class="eyebrow">SECURE OWNER ACCESS</span><h2>دخول المالك</h2></div><span class="lock-mark">♙</span></div>
+      <label>عنوان واجهة التخزين (Worker URL)<input id="apiUrl" type="url" placeholder="https://your-worker.your-subdomain.workers.dev" autocomplete="url"></label>
+      <label>رمز دخول المالك<input id="ownerToken" type="password" placeholder="أدخل الرمز السري" autocomplete="current-password"></label>
+      <button class="btn btn-primary admin-btn" id="connectBtn" type="button">الاتصال الآمن <span>←</span></button><p class="form-message" id="loginMessage" role="status"></p>
+    </section>
+    <section class="admin-workspace" id="workspace" hidden>
+      <div class="admin-toolbar"><div><span class="eyebrow">FILE LIBRARY</span><h2>مكتبة الملفات</h2><p id="fileStats">جارٍ تحميل الملفات…</p></div><button class="btn btn-ghost" id="logoutBtn" type="button">تسجيل الخروج</button></div>
+      <div class="upload-zone" id="dropZone"><div class="upload-symbol">⇧</div><h3>اسحب الملفات إلى هنا</h3><p>أو اختر ملفات من جهازك — صور، مستندات، PDF، ZIP، APK، صوت، فيديو وغيرها.</p><input id="fileInput" type="file" multiple><label class="btn btn-primary" for="fileInput">اختيار الملفات</label><small>الحد الافتراضي 100 ميجابايت للملف الواحد، ويمكن تغييره من إعدادات Worker.</small></div>
+      <div class="upload-queue" id="uploadQueue" aria-live="polite"></div>
+      <div class="library-head"><h3>الملفات المرفوعة</h3><div><input id="fileSearch" type="search" placeholder="ابحث باسم الملف…"><button class="btn btn-ghost" id="refreshBtn" type="button">تحديث ↻</button></div></div>
+      <div class="file-grid" id="fileGrid"><div class="empty-state">لا توجد ملفات بعد.</div></div>
+    </section>
+    <p class="admin-footnote">هذه الصفحة واجهة إدارة فقط. حماية العمليات تتم على الخادم بواسطة رمز سري محفوظ كـ Secret، وليس بمجرد إخفاء الصفحة.</p>
+  </main>
+</body></html>

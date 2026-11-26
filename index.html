@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b16">
+  <meta name="description" content="OSAMA STORE — منصة عربية للألعاب والتطبيقات وألعاب وأدوات المتصفح.">
+  <title>OSAMA STORE | ألعاب وتطبيقات وأدوات</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/common.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">تجاوز إلى المحتوى</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="OSAMA STORE الصفحة الرئيسية">
+        <span class="brand-mark">O</span><span>OSAMA <b>STORE</b></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+      <nav class="main-nav" id="mainNav" aria-label="القائمة الرئيسية">
+        <a class="active" href="index.html">الرئيسية</a>
+        <a href="#games">الألعاب</a><a href="#apps">التطبيقات</a><a href="#browser">المتصفح</a><a href="#websites">المواقع</a>
+        <a href="about.html">عن الموقع</a>
+      </nav>
+      <div class="header-tools"><button class="theme-toggle" id="themeToggle" type="button" aria-label="تبديل المظهر" title="تبديل المظهر">☼</button><a class="header-action" href="generator.html">أداة إضافة محتوى <span>＋</span></a></div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="hero-glow"></div>
+      <div class="container hero-content">
+        <span class="eyebrow"><i></i> اكتشف عالماً رقمياً بلا حدود</span>
+        <h1>اكتشف. جرّب.<br><span>واستمتع.</span></h1>
+        <p>منصتك الرقمية لاكتشاف الألعاب والتطبيقات والمواقع والأدوات، مع مكتبة ملفات منظمة وتجربة استخدام سريعة وأنيقة.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#catalog">استكشف المحتوى <span>←</span></a>
+          <a class="btn btn-ghost" href="#browser">ألعاب المتصفح</a>
+        </div>
+        <div class="hero-highlights"><span>✦ مكتبة متجددة</span><span>⌕ بحث ذكي</span><span>♡ قوائمك المفضلة</span></div>
+        <div class="hero-stats">
+          <div><strong id="totalCount">0</strong><span>عنصر منشور</span></div>
+          <div><strong>4</strong><span>أنواع محتوى</span></div>
+          <div><strong>100%</strong><span>واجهة عربية</span></div>
+        </div>
+      </div>
+      <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+      <div class="hero-decoration">OS</div>
+    </section>
+
+    <section class="container search-section" id="catalog">
+      <div class="section-heading">
+        <div><span class="eyebrow">مكتبة OSAMA STORE</span><h2>ماذا تريد أن تكتشف؟</h2></div>
+        <span class="muted" id="resultsCount" aria-live="polite">جارٍ تحميل المحتوى…</span>
+      </div>
+      <div class="search-panel">
+        <label class="search-box"><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="ابحث عن لعبة أو تطبيق أو أداة…" autocomplete="off"><kbd>بحث فوري</kbd></label>
+        <div class="filter-row">
+          <label class="sr-only" for="typeFilter">نوع المحتوى</label>
+          <select id="typeFilter"><option value="all">كل الأنواع</option><option value="game">ألعاب</option><option value="app">تطبيقات</option><option value="browser">ألعاب وأدوات المتصفح</option><option value="website">مواقع إلكترونية</option></select>
+          <label class="sr-only" for="categoryFilter">القسم</label>
+          <select id="categoryFilter"><option value="all">كل الأقسام</option></select>
+          <label class="sr-only" for="sortFilter">الترتيب</label>
+          <select id="sortFilter"><option value="newest">الأحدث أولاً</option><option value="title">الاسم: أ إلى ي</option><option value="featured">المميزة أولاً</option></select>
+          <label class="favorite-filter"><input id="favoritesOnly" type="checkbox"> المفضلة <span id="favoriteCount">0</span></label>
+          <button class="text-button" id="resetFilters" type="button">إعادة ضبط</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="container category-strip" aria-label="الأقسام السريعة">
+      <a href="#games" class="category-chip"><span>🎮</span> الألعاب</a>
+      <a href="#apps" class="category-chip"><span>📱</span> التطبيقات</a>
+      <a href="#browser" class="category-chip"><span>🌐</span> المتصفح</a>
+      <a href="#websites" class="category-chip"><span>🧭</span> مواقع مفيدة</a>
+      <a href="generator.html" class="category-chip"><span>✦</span> أضف محتواك</a>
+    </section>
+
+    <section class="container content-section" id="games">
+      <div class="section-heading"><div><span class="eyebrow">PLAY & EXPLORE</span><h2>الألعاب</h2></div><button class="section-link" data-type-link="game">عرض الألعاب ←</button></div>
+      <div class="card-grid" id="gamesGrid"></div>
+    </section>
+    <section class="container content-section" id="apps">
+      <div class="section-heading"><div><span class="eyebrow">TOOLS & APPS</span><h2>التطبيقات والأدوات</h2></div><button class="section-link" data-type-link="app">عرض التطبيقات ←</button></div>
+      <div class="card-grid" id="appsGrid"></div>
+    </section>
+    <section class="container content-section" id="browser">
+      <div class="section-heading"><div><span class="eyebrow">PLAY IN YOUR BROWSER</span><h2>ألعاب وأدوات المتصفح</h2></div><button class="section-link" data-type-link="browser">عرض الكل ←</button></div>
+      <div class="card-grid" id="browserGrid"></div>
+    </section>
+    <section class="container content-section" id="websites">
+      <div class="section-heading"><div><span class="eyebrow">DISCOVER THE WEB</span><h2>مواقع مفيدة ومختارة</h2><p class="section-subtitle">دليل مبسط لمواقع الويب والخدمات والمنصات التي تستحق الاكتشاف.</p></div><button class="section-link" data-type-link="website" type="button">عرض المواقع ←</button></div>
+      <div class="card-grid" id="websitesGrid"></div>
+    </section>
+    <section class="container notice">
+      <div class="notice-icon">✦</div><div><h3>محتوى واضح وروابط مسؤولة</h3><p>روابط واضحة، ومحتوى منظم، وملفات يضيفها مالك المنصة من لوحة إدارة خاصة وآمنة.</p></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div><a class="brand" href="index.html"><span class="brand-mark">O</span><span>OSAMA <b>STORE</b></span></a><p>مساحة رقمية عربية للألعاب والتطبيقات والأدوات.</p></div>
+      <div class="footer-links"><a href="about.html">عن الموقع</a><a href="contact.html">اتصل بنا</a><a href="privacy.html">الخصوصية</a><a href="terms.html">اتفاقية الاستخدام</a></div>
+    </div>
+    <div class="container footer-bottom"><span>© <span data-year></span> OSAMA STORE</span><span>صُمم ليكون سريعاً وبسيطاً.</span></div>
+  </footer>
+</body>
+</html>
